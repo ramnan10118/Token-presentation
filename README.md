@@ -1,16 +1,25 @@
-# React + Vite
+# Token presentation
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Interactive slide deck (Vite + React) about tokens, packets, and how LLMs read context.
 
-Currently, two official plugins are available:
+## Local
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+```bash
+npm install
+npm run dev
+```
 
-## React Compiler
+## GitHub Pages
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+The site is built for **`/Token-presentation/`** (repo name). Live URL after deploy:
 
-## Expanding the ESLint configuration
+**https://ramnan10118.github.io/Token-presentation/**
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### One-time setup in the repo on GitHub
+
+1. Open **Settings → Pages**.
+2. Under **Build and deployment → Source**, choose **GitHub Actions** (not “Deploy from a branch”).
+3. Push to `main` (or merge a PR). The workflow **Deploy to GitHub Pages** builds and publishes `dist/`.
+4. After the first successful run, the environment URL appears in the workflow run and in **Settings → Pages**.
+
+Pushes to `main` trigger a new deploy automatically.
